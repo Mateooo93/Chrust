@@ -1,3 +1,4 @@
+// Original work by Mateooo93 and contributors. See ATTRIBUTION.md for GPLv3 section 7(b) attribution terms.
 // Replaces the old product name inside the Rust sources without touching
 // anything else: files are read with the encoding their byte-order mark (or
 // content) says, and written back byte-for-byte apart from the ASCII

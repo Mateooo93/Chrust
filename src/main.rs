@@ -1,3 +1,4 @@
+// Original work by Mateooo93 and contributors. See ATTRIBUTION.md for GPLv3 section 7(b) attribution terms.
 // No console window behind the browser. This is set in every build, not just
 // release ones: a debug build that opened a console beside the window also
 // died with it when the console was closed. Output goes to `chrust.log`.

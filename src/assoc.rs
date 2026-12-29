@@ -1,3 +1,4 @@
+// Original work by Mateooo93 and contributors. See ATTRIBUTION.md for GPLv3 section 7(b) attribution terms.
 //! Registering Chrust as a browser, so Windows offers it in "Default apps"
 //! and every other program can hand it a link.
 //!

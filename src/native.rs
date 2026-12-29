@@ -1,3 +1,4 @@
+// Original work by Mateooo93 and contributors. See ATTRIBUTION.md for GPLv3 section 7(b) attribution terms.
 //! Engine calls that wry does not wrap. On Windows these go straight to
 //! WebView2.
 

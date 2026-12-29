@@ -1,3 +1,4 @@
+# Original work by Mateooo93 and contributors. See ATTRIBUTION.md for GPLv3 section 7(b) attribution terms.
 """Extract every RT_GROUP_ICON / RT_ICON from a Windows PE file.
 
 Writes one .ico per icon group (all sizes the file carries), and a .png per

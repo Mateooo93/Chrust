@@ -1,3 +1,4 @@
+// Original work by Mateooo93 and contributors. See ATTRIBUTION.md for GPLv3 section 7(b) attribution terms.
 //! A log file for things that go wrong, since release builds have no console.
 //!
 //! Everything `log` records and every panic is appended to

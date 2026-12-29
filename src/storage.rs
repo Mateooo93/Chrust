@@ -1,3 +1,4 @@
+// Original work by Mateooo93 and contributors. See ATTRIBUTION.md for GPLv3 section 7(b) attribution terms.
 //! Files Chrust keeps between runs: under `%LOCALAPPDATA%\Chrust` on
 //! Windows, under `$XDG_DATA_HOME/chrust` (usually `~/.local/share/chrust`)
 //! elsewhere.

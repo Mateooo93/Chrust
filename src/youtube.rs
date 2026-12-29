@@ -1,3 +1,4 @@
+// Original work by Mateooo93 and contributors. See ATTRIBUTION.md for GPLv3 section 7(b) attribution terms.
 //! YouTube video ads.
 //!
 //! A network rule cannot stop a video ad: the ad and the video are served by

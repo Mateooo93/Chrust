@@ -1,3 +1,4 @@
+// Original work by Mateooo93 and contributors. See ATTRIBUTION.md for GPLv3 section 7(b) attribution terms.
 //! The page engine: one WebView2 environment for the whole browser.
 //!
 //! Making the environment finds the WebView2 runtime and starts its browser

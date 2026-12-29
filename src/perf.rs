@@ -1,3 +1,4 @@
+// Original work by Mateooo93 and contributors. See ATTRIBUTION.md for GPLv3 section 7(b) attribution terms.
 //! Start-up timings in the log, so "it feels faster" can be checked against
 //! numbers instead of guessed at.
 //!

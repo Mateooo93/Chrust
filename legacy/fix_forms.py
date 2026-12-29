@@ -1,3 +1,4 @@
+# Original work by Mateooo93 and contributors. See ATTRIBUTION.md for GPLv3 section 7(b) attribution terms.
 p = 'src/util.rs'
 s = open(p, encoding='utf-8').read()
 s = s.replace('''pub fn escape_html(s: &str) -> String {''', '''pub fn url_encode_component(s: &str) -> String {

@@ -277,3 +277,7 @@ reinstall.
 ## Licence
 
 See the repository for licence details.
+
+## License and attribution
+
+Original source is licensed under [GPL-3.0-only](LICENSE), with a reasonable author attribution term under GPLv3 section 7(b). See [ATTRIBUTION.md](ATTRIBUTION.md) for the term and licensing scope. Third-party components retain their own licenses.

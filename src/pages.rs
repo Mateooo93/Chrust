@@ -1,3 +1,4 @@
+// Original work by Mateooo93 and contributors. See ATTRIBUTION.md for GPLv3 section 7(b) attribution terms.
 //! Built-in pages served through the `chrustport` custom protocol.
 //!
 //! Each page gets its data as one JSON blob and builds its DOM with

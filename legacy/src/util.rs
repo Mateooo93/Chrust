@@ -1,4 +1,5 @@
 #![allow(dead_code)]
+// Original work by Mateooo93 and contributors. See ATTRIBUTION.md for GPLv3 section 7(b) attribution terms.
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Default)]
 pub struct Color {

@@ -1,4 +1,5 @@
 #![allow(dead_code)]
+// Original work by Mateooo93 and contributors. See ATTRIBUTION.md for GPLv3 section 7(b) attribution terms.
 //! Layout engine: builds a box tree and performs block, inline, table and flex
 //! layout with real text measurement.
 

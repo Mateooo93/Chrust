@@ -1,3 +1,4 @@
+// Original work by Mateooo93 and contributors. See ATTRIBUTION.md for GPLv3 section 7(b) attribution terms.
 fn main() {
     println!("cargo:rerun-if-changed=assets/chrust/chrust.rc");
     println!("cargo:rerun-if-changed=assets/chrust/chrust.ico");

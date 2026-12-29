@@ -1,3 +1,4 @@
+// Original work by Mateooo93 and contributors. See ATTRIBUTION.md for GPLv3 section 7(b) attribution terms.
 // Builds the filter lists embedded in Chrust (assets/filters), so a release
 // does not have to download rules before it can block an ad.
 //

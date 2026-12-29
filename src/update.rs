@@ -1,3 +1,4 @@
+// Original work by Mateooo93 and contributors. See ATTRIBUTION.md for GPLv3 section 7(b) attribution terms.
 //! Checking GitHub for a newer Chrust and installing it.
 //!
 //! Replacing the running executable is Windows-only; on other platforms the

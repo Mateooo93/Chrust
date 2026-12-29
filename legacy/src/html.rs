@@ -1,4 +1,5 @@
 #![allow(dead_code)]
+// Original work by Mateooo93 and contributors. See ATTRIBUTION.md for GPLv3 section 7(b) attribution terms.
 //! A hand-written HTML tokenizer and tree builder (HTML5-flavoured, with
 //! error recovery for the common cases found on real pages).
 

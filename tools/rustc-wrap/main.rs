@@ -1,3 +1,4 @@
+// Original work by Mateooo93 and contributors. See ATTRIBUTION.md for GPLv3 section 7(b) attribution terms.
 // rustc-wrap: cargo rustc-wrapper that hands most compilations to sccache.
 //
 // Windows caps a process command line at 32767 characters, and some crates here
